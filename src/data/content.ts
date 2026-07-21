@@ -11,11 +11,12 @@
 import images from "./images.json";
 
 /** Replace with the official WhatsApp link after client confirmation. */
-export const WHATSAPP_URL = "#";
+export const WHATSAPP_URL = "https://wa.me/6285608426946";
 /** Replace with the official Instagram link after client confirmation. */
-export const INSTAGRAM_URL = "#";
+export const INSTAGRAM_URL = "https://www.instagram.com/fellaswimming/";
 /** Replace with the general service-area placeholder after client confirmation. */
-export const SERVICE_AREA = "Informasi lokasi tersedia melalui admin.";
+export const SERVICE_AREA =
+  "Sidoarjo, Jawa Timur. Sesi tersedia di ClubHouse, apartemen, dan hotel.";
 
 export const siteConfig = {
   brand: "Fella Swimming",
@@ -49,7 +50,10 @@ export const hero = {
   highlights: [
     { title: "Untuk Berbagai Usia", desc: "Dari toddler hingga dewasa" },
     { title: "Pendekatan Bertahap", desc: "Sesuai kemampuan awal" },
-    { title: "Pilihan Kelas Fleksibel", desc: "Privat, kelompok kecil, atau bersama" },
+    {
+      title: "Pilihan Lokasi Fleksibel",
+      desc: "ClubHouse, apartemen, atau hotel",
+    },
   ],
   image: images.hero,
 };
@@ -122,28 +126,26 @@ export const programs = {
 };
 
 export const learningPrinciples = {
-  label: "Cara Kami Mendampingi",
-  heading: "Belajar dengan Proses yang Lebih Terarah",
+  label: "The Fella Approach",
+  heading:
+    "Bukan Sekadar Mengajarkan Teknik. Kami Membantu Setiap Peserta Berkembang di Dalam Air.",
+  body:
+    "Fella Swimming menggunakan pendekatan coaching yang terinspirasi dari UK Coaching Method, dengan fokus pada proses belajar yang terarah, nyaman, dan sesuai dengan perkembangan setiap peserta.",
   items: [
     {
       step: "01",
-      title: "Kenali Kemampuan Awal",
-      desc: "Latihan dimulai dengan memahami kenyamanan dan kemampuan dasar peserta.",
+      title: "Memahami Peserta",
+      desc: "Setiap peserta memiliki pengalaman, karakter, dan tingkat kenyamanan yang berbeda di dalam air. Kami memulai proses belajar dengan memahami kebutuhan dan tujuan masing-masing peserta.",
     },
     {
       step: "02",
-      title: "Bangun Rasa Aman",
-      desc: "Peserta diperkenalkan pada aktivitas air secara bertahap dan tidak terburu-buru.",
+      title: "Mengembangkan Kemampuan",
+      desc: "Teknik berenang dibangun secara bertahap melalui latihan yang terstruktur dan sesuai dengan perkembangan kemampuan peserta.",
     },
     {
       step: "03",
-      title: "Pelajari Teknik",
-      desc: "Materi diberikan melalui latihan yang terstruktur dan mudah diikuti.",
-    },
-    {
-      step: "04",
-      title: "Kembangkan Kepercayaan Diri",
-      desc: "Setiap perkembangan menjadi bagian penting dalam perjalanan belajar peserta.",
+      title: "Menumbuhkan Keyakinan",
+      desc: "Tujuan belajar bukan hanya menguasai gerakan, tetapi membangun rasa percaya diri agar peserta lebih nyaman dan mandiri di dalam air.",
     },
   ],
 };
@@ -185,6 +187,7 @@ export const whyChoose = {
     "Latihan diberikan secara bertahap",
     "Komunikasi yang ramah dan mudah dipahami",
     "Fokus pada kenyamanan serta perkembangan peserta",
+    "UK Coaching Approach — pendekatan pembelajaran yang berfokus pada proses, perkembangan, dan kepercayaan diri setiap peserta.",
   ],
   highlight:
     "Setiap kemajuan, sekecil apa pun, adalah bagian penting dari proses belajar.",
@@ -221,15 +224,13 @@ export const userJourney = {
 export const coaching = {
   label: "Pendamping di Kolam",
   heading: "Coach yang Mendampingi, Bukan Sekadar Memberi Instruksi",
-  body: "Pendampingan yang baik membantu peserta memahami teknik sekaligus merasa lebih nyaman selama proses latihan.",
+  body:
+    "Coach berlisensi Fella mendampingi setiap sesi dengan perhatian pada teknik, kenyamanan, dan perkembangan peserta.",
   image: images.coaching,
-  /**
-   * NOTE: Replace this copy with verified coach information after client confirmation.
-   */
   pillars: [
     {
-      title: "Pendekatan Mengajar",
-      desc: "Materi disampaikan dengan cara yang mudah dipahami dan disesuaikan dengan kemampuan peserta.",
+      title: "Coach Berlisensi",
+      desc: "Setiap sesi didampingi coach berlisensi dari Fella Swimming.",
     },
     {
       title: "Fokus Latihan",
@@ -321,7 +322,7 @@ export const faq = {
     },
     {
       q: "Di mana sesi latihan dilaksanakan?",
-      a: "Detail lokasi sesi latihan dapat dikonsultasikan langsung dengan admin Fella Swimming sesuai dengan program yang dipilih.",
+      a: "Sesi tersedia di ClubHouse, apartemen, dan hotel di Sidoarjo. Pilihan lokasi dapat dikonsultasikan bersama admin sesuai program dan ketersediaan.",
     },
     {
       q: "Apa yang perlu dipersiapkan sebelum sesi pertama?",
