@@ -27,10 +27,6 @@ export function Hero() {
           className="flex items-center justify-between"
         >
           <SectionLabel>{hero.label}</SectionLabel>
-          <span className="hidden items-center gap-2 text-xs font-medium uppercase tracking-[0.2em] text-charcoal/40 md:flex">
-            <span className="h-1.5 w-1.5 rounded-full bg-coral" />
-            Belajar bertahap
-          </span>
         </motion.div>
 
         {/* Main grid */}
@@ -41,18 +37,18 @@ export function Hero() {
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display text-[2.6rem] font-extrabold leading-[0.98] tracking-tight text-charcoal sm:text-6xl lg:text-[5.2rem] xl:text-[5.8rem]"
+              className="max-w-[12ch] font-display text-[2.75rem] font-extrabold leading-[0.96] tracking-tight text-charcoal sm:text-6xl lg:text-[5rem] xl:text-[5.45rem]"
             >
-              Bukan Sekadar{" "}
-              <span className="relative inline-block">
-                <span className="relative z-10 text-coral">Bisa Berenang.</span>
-              </span>{" "}
-              Saatnya Lebih Percaya Diri di Air.
+              <span className="block">Bukan sekadar</span>
+              <span className="font-editorial block font-medium italic tracking-[-0.035em] text-coral">
+                bisa berenang.
+              </span>
+              <span className="block">Belajar untuk yakin di air.</span>
             </motion.h1>
           </div>
 
           {/* Image column */}
-          <div className="col-span-12 lg:col-span-4">
+          <div className="col-span-12 lg:col-span-4 lg:pt-5">
             <motion.div
               initial={{ opacity: 0, scale: 0.96, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -112,15 +108,12 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.55 }}
             className="col-span-12 grid grid-cols-1 gap-4 sm:grid-cols-3 lg:col-span-6 lg:col-start-7"
           >
-            {hero.highlights.map((h, i) => (
+            {hero.highlights.map((h) => (
               <div
                 key={h.title}
                 className="group relative border-t border-charcoal/15 bg-transparent py-5 transition-[border-color] hover:border-coral"
               >
-                <span className="font-display text-xs font-bold text-coral">
-                  0{i + 1}
-                </span>
-                <h3 className="mt-2 font-display text-sm font-bold text-charcoal">
+                <h3 className="font-display text-sm font-bold text-charcoal">
                   {h.title}
                 </h3>
                 <p className="mt-1 text-xs leading-relaxed text-charcoal/60">
@@ -135,7 +128,7 @@ export function Hero() {
       {/* scroll hint */}
       <div className="container-edge relative mt-14 hidden md:block">
         <div className="flex items-center gap-2 text-xs font-medium uppercase tracking-[0.2em] text-charcoal/40">
-          <ChevronDown className="h-4 w-4 animate-bounce" />
+          <ChevronDown className="h-4 w-4" />
           Gulir untuk menjelajah
         </div>
       </div>

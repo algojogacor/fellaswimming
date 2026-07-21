@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { motion } from "framer-motion";
 import { Check, HelpCircle } from "lucide-react";
 import { classFormats } from "@/data/content";
 import { SectionLabel } from "./section-label";
@@ -24,22 +23,22 @@ export function ClassFormats() {
           </Reveal>
         </div>
 
-        {/* cards */}
-        <RevealGroup className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3 lg:mt-16 lg:gap-7">
+        {/* format comparison */}
+        <RevealGroup className="mt-12 grid grid-cols-1 gap-x-8 md:grid-cols-3 lg:mt-16">
           {classFormats.items.map((item) => (
             <RevealItem key={item.name} className="h-full">
               <div
                 className={cn(
-                  "relative flex h-full flex-col border-t p-7 transition-[background-color,border-color,box-shadow,transform] duration-500",
+                  "relative flex h-full flex-col border-t py-7 transition-[border-color] duration-500",
                   item.recommended
-                    ? "border-coral bg-charcoal text-ivory shadow-[0_30px_60px_-25px_rgba(23,63,75,0.5)]"
-                    : "border border-charcoal/10 bg-white text-charcoal hover:border-coral/40"
+                    ? "border-coral text-charcoal"
+                    : "border-charcoal/15 text-charcoal hover:border-coral/60"
                 )}
               >
                 <h3
                   className={cn(
                     "font-display text-2xl font-extrabold leading-tight",
-                    item.recommended ? "text-ivory" : "text-charcoal"
+                    "text-charcoal"
                   )}
                 >
                   {item.name}
@@ -47,7 +46,7 @@ export function ClassFormats() {
                 <p
                   className={cn(
                     "mt-3 text-sm leading-relaxed",
-                    item.recommended ? "text-ivory/70" : "text-charcoal/60"
+                    "text-charcoal/60"
                   )}
                 >
                   {item.desc}
@@ -56,7 +55,7 @@ export function ClassFormats() {
                 <div
                   className={cn(
                     "my-6 h-px w-full",
-                    item.recommended ? "bg-ivory/15" : "bg-charcoal/10"
+                    "bg-charcoal/10"
                   )}
                 />
 
@@ -66,9 +65,7 @@ export function ClassFormats() {
                       <span
                         className={cn(
                           "mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full",
-                          item.recommended
-                            ? "bg-coral text-white"
-                            : "bg-mint/60 text-charcoal"
+                          item.recommended ? "bg-coral text-white" : "bg-mint/60 text-charcoal"
                         )}
                       >
                         <Check className="h-3 w-3" strokeWidth={3} />
@@ -76,7 +73,7 @@ export function ClassFormats() {
                       <span
                         className={cn(
                           "text-sm leading-snug",
-                          item.recommended ? "text-ivory/85" : "text-charcoal/75"
+                          "text-charcoal/75"
                         )}
                       >
                         {f}
@@ -88,10 +85,10 @@ export function ClassFormats() {
                 <Link
                   href="#konsultasi"
                   className={cn(
-                    "mt-8 inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold transition-[background-color,border-color,color,transform] active:scale-[0.96]",
+                    "mt-8 inline-flex min-h-11 items-center gap-2 self-start border-b border-current py-2 text-sm font-semibold transition-[color,transform] active:scale-[0.96]",
                     item.recommended
-                      ? "bg-coral text-white hover:bg-coral-soft"
-                      : "border border-charcoal/20 text-charcoal hover:border-coral hover:text-coral"
+                      ? "text-coral hover:text-coral-soft"
+                      : "text-charcoal hover:text-coral"
                   )}
                 >
                   <HelpCircle className="h-4 w-4" />

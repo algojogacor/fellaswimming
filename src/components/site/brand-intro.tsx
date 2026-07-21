@@ -40,21 +40,6 @@ export function BrandIntro() {
                   alt="Coach mendampingi peserta di pinggir kolam"
                 />
               </motion.div>
-              {/* floating stat-style badge */}
-              <motion.div
-                initial={{ opacity: 0, scale: 0.85 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true, amount: 0.5 }}
-                transition={{ duration: 0.6, delay: 0.4 }}
-                className="absolute -right-3 top-6 flex flex-col items-center rounded-md bg-coral px-4 py-3 text-white shadow-xl md:-right-6"
-              >
-                <span className="font-display text-2xl font-extrabold leading-none">
-                  4
-                </span>
-                <span className="mt-1 text-[0.6rem] font-semibold uppercase tracking-wider">
-                  Pilihan Kelas
-                </span>
-              </motion.div>
             </div>
           </div>
 

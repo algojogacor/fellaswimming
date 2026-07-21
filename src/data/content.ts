@@ -161,7 +161,7 @@ export const classFormats = {
     {
       name: "Kelas Kelompok Kecil",
       desc: "Jumlah peserta lebih terbatas sehingga interaksi dengan coach terasa lebih intensif.",
-      features: ["Perhatian lebih terfokus", "Interaksi lebih intensif", "Pace kelompok terjaga"],
+      features: ["Perhatian lebih terfokus", "Interaksi lebih intensif", "Ritme kelompok terjaga"],
       recommended: true,
     },
     {

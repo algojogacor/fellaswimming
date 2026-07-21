@@ -1,7 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { HelpCircle } from "lucide-react";
 import {
   Accordion,
   AccordionContent,
@@ -37,12 +35,10 @@ export function Faq() {
               </p>
             </Reveal>
             <Reveal delay={0.15}>
-              <div className="mt-6 inline-flex items-center gap-2 rounded-2xl bg-mint/40 p-4">
-                <HelpCircle className="h-5 w-5 text-charcoal" />
-                <span className="text-sm font-medium text-charcoal">
-                  Masih ada pertanyaan? Hubungi admin kami.
-                </span>
-              </div>
+              <p className="mt-8 border-l-2 border-coral pl-4 text-sm leading-relaxed text-charcoal/70">
+                Masih ada yang ingin ditanyakan? Admin Fella Swimming siap
+                membantu melalui tombol konsultasi.
+              </p>
             </Reveal>
           </div>
 
@@ -59,17 +55,17 @@ export function Faq() {
                   <AccordionItem
                     key={i}
                     value={`item-${i}`}
-                    className="overflow-hidden rounded-2xl border border-charcoal/10 bg-white/70 px-5 backdrop-blur transition-colors data-[state=open]:border-coral/40 data-[state=open]:bg-white mb-3"
+                    className="border-t border-charcoal/15 px-0 transition-colors last:border-b data-[state=open]:border-coral"
                   >
                     <AccordionTrigger className="py-5 text-left font-display text-base font-bold text-charcoal hover:no-underline">
                       <span className="flex items-start gap-3">
-                        <span className="font-display text-sm font-extrabold text-coral">
+                        <span className="font-display text-xs font-extrabold tracking-[0.12em] text-coral">
                           0{i + 1}
                         </span>
                         <span className="flex-1">{item.q}</span>
                       </span>
                     </AccordionTrigger>
-                    <AccordionContent className="pb-5 pl-8 text-sm leading-relaxed text-charcoal/70">
+                    <AccordionContent className="max-w-2xl pb-6 pl-8 text-sm leading-relaxed text-charcoal/70">
                       {item.a}
                     </AccordionContent>
                   </AccordionItem>

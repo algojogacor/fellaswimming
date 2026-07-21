@@ -12,17 +12,12 @@ export function Footer() {
           {/* brand */}
           <div className="col-span-12 lg:col-span-5">
             <div className="flex items-center gap-2.5">
-              <span className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-coral text-white">
+              <span className="relative flex h-10 w-10 items-center justify-center rounded-md bg-coral text-white">
                 <span className="font-display text-base font-extrabold">F</span>
               </span>
-              <div className="flex flex-col leading-none">
-                <span className="font-display text-xl font-extrabold tracking-tight text-ivory">
-                  {footer.brand}
-                </span>
-                <span className="text-[0.625rem] font-semibold uppercase tracking-[0.3em] text-coral">
-                  Swimming
-                </span>
-              </div>
+              <span className="font-display text-xl font-extrabold tracking-tight text-ivory">
+                {footer.brand}
+              </span>
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-ivory/60">
               {footer.description}
