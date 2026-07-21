@@ -19,7 +19,7 @@ export function Gallery() {
   return (
     <section
       id="galeri"
-      className="relative overflow-hidden bg-gradient-to-b from-ivory to-mint/15 py-20 md:py-28"
+      className="relative overflow-hidden bg-ivory py-20 md:py-28"
     >
       <div className="container-edge">
         {/* heading */}
@@ -53,7 +53,7 @@ export function Gallery() {
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ duration: 0.6, delay: i * 0.08 }}
                   className={cn(
-                    "group relative overflow-hidden rounded-2xl shadow-[0_20px_40px_-30px_rgba(28,28,26,0.5)]",
+                    "group relative overflow-hidden rounded-[0.85rem] outline outline-1 outline-black/10 shadow-[0_20px_40px_-30px_rgba(23,63,75,0.42)]",
                     spanClass
                   )}
                 >
@@ -66,7 +66,7 @@ export function Gallery() {
                     aria-hidden
                     className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
                   />
-                  <figcaption className="absolute bottom-0 left-0 right-0 translate-y-2 p-4 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
+                  <figcaption className="absolute bottom-0 left-0 right-0 translate-y-2 p-4 opacity-0 transition-[opacity,transform] duration-500 group-hover:translate-y-0 group-hover:opacity-100">
                     <span className="font-display text-sm font-semibold text-white">
                       {item.caption}
                     </span>
@@ -74,11 +74,6 @@ export function Gallery() {
                       0{i + 1} / 0{gallery.items.length}
                     </span>
                   </figcaption>
-                  {isFeatured && (
-                    <span className="absolute right-3 top-3 rounded-full bg-coral px-3 py-1 text-[0.65rem] font-bold uppercase tracking-wider text-white">
-                      Unggulan
-                    </span>
-                  )}
                 </motion.figure>
               );
             })}
@@ -95,7 +90,7 @@ export function Gallery() {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, delay: i * 0.05 }}
-                className="relative aspect-[3/4] w-[78%] shrink-0 snap-center overflow-hidden rounded-2xl shadow-xl"
+                className="relative aspect-[3/4] w-[78%] shrink-0 snap-center overflow-hidden rounded-[0.85rem] outline outline-1 outline-black/10 shadow-xl"
               >
                 <OptimizedImage src={item.src} alt={item.caption} />
                 <div

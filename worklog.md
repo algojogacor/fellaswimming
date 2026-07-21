@@ -55,3 +55,26 @@ Stage Summary:
 - Indonesian copy throughout. Placeholder notes present for coach info + progress stories (per spec).
 - Verification status: ALL PASS — renders on mobile + desktop, all interactions work (accordion, mobile menu, smooth scroll), 0 console errors, 0 lint errors, 0 horizontal overflow, sticky footer.
 - Next steps for recurring cron: minor polish + propose enhancements (e.g. add a "marquee" of trust signals, animated wave background on hero, image lightbox on gallery click, form-style consultation wizard).
+
+---
+
+## 2026-07-21 — Visual System Merge
+
+- Updated `src/app/layout.tsx` and `src/app/globals.css` with Bricolage Grotesque + Newsreader and an aquatic system: Deep Ink Navy, Pool Blue, Aqua, Ice Blue, and Warm White.
+- Preserved the existing one-page section order, hero image composition, alternating program layout, asymmetric gallery, FAQ accordion, consultation route, and footer information.
+- Reworked components with editorial dividers, restrained radii, image outlines, dark navy coach/CTA treatments, consistent touch targets, and reduced-motion handling.
+- Removed visible internal replacement notes, sparkle badges, decorative blobs, fake “Populer” treatment, curved/wave decoration, and artificial progress percentages.
+- Replaced the prior coral/mint presentation with aquatic aliases so the established component layout remains intact while the identity changes consistently.
+- Validation started with `bun run lint`, `bunx tsc --noEmit`, and `bun run build`; dependency installation was required because `node_modules` was absent. Final command outcomes and browser QA are pending completion of `bun install --frozen-lockfile`.
+
+## 2026-07-21 — Floating Navigation Refinement
+
+- Replaced the full-width sticky navigation and mobile drawer with a semi-transparent, fixed right-side section marker that reflects the current section while scrolling.
+- Reclaimed the former header space in the hero so the page begins naturally without a redundant top bar.
+- Added an animated, keyboard-accessible `Kembali ke atas` action after 480px of scrolling; it uses smooth scrolling unless the visitor requests reduced motion.
+- Re-ran `bun run lint` after the navigation refinement: passed with no ESLint findings.
+
+## 2026-07-21 — Navigation Simplification
+
+- Removed the floating section marker after visual review showed that it could overlap page content.
+- Kept the `Kembali ke atas` action and moved it slightly inward and upward from the lower-right viewport edge; lint and mobile Playwright visual QA passed.

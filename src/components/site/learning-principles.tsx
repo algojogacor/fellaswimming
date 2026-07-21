@@ -11,13 +11,12 @@ export function LearningPrinciples() {
       id="cara-belajar"
       className="relative overflow-hidden bg-charcoal py-20 text-ivory md:py-28"
     >
-      {/* subtle decorative ripples */}
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-20"
+        className="pointer-events-none absolute inset-x-0 top-0 h-64 opacity-20"
         style={{
           backgroundImage:
-            "radial-gradient(circle at 15% 20%, rgba(191,227,208,0.4) 0%, transparent 35%), radial-gradient(circle at 85% 75%, rgba(242,107,74,0.25) 0%, transparent 40%)",
+            "linear-gradient(115deg, rgba(103,200,215,0.4), transparent 54%)",
         }}
       />
 
@@ -39,7 +38,6 @@ export function LearningPrinciples() {
           <div className="relative">
             {/* the connecting line */}
             <div className="absolute left-0 right-0 top-1/2 h-px -translate-y-1/2 bg-gradient-to-r from-transparent via-ivory/30 to-transparent" />
-            {/* moving dot accents on line */}
             <div className="absolute left-0 right-0 top-1/2 flex -translate-y-1/2 justify-between px-[12%]">
               {learningPrinciples.items.map((item, i) => (
                 <motion.span
@@ -47,11 +45,9 @@ export function LearningPrinciples() {
                   initial={{ scale: 0 }}
                   whileInView={{ scale: 1 }}
                   viewport={{ once: true, amount: 0.6 }}
-                  transition={{ delay: 0.3 + i * 0.15, type: "spring", stiffness: 200 }}
+                  transition={{ delay: 0.3 + i * 0.15, type: "spring", duration: 0.3, bounce: 0 }}
                   className="relative z-10 flex h-4 w-4 items-center justify-center rounded-full bg-coral ring-4 ring-charcoal"
-                >
-                  <span className="absolute h-full w-full animate-ping rounded-full bg-coral/40" />
-                </motion.span>
+                />
               ))}
             </div>
 

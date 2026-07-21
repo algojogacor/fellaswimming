@@ -15,7 +15,7 @@ export const WHATSAPP_URL = "#";
 /** Replace with the official Instagram link after client confirmation. */
 export const INSTAGRAM_URL = "#";
 /** Replace with the general service-area placeholder after client confirmation. */
-export const SERVICE_AREA = "Area layanan dapat dikonsultasikan dengan admin.";
+export const SERVICE_AREA = "Informasi lokasi tersedia melalui admin.";
 
 export const siteConfig = {
   brand: "Fella Swimming",
@@ -40,7 +40,7 @@ export const nav = {
 };
 
 export const hero = {
-  label: "Swimming Lessons for Every Journey",
+  label: "Belajar dengan ritme sendiri",
   headline: "Bukan Sekadar Bisa Berenang. Saatnya Lebih Percaya Diri di Air.",
   description:
     "Program belajar renang yang dirancang untuk membantu setiap peserta berkembang secara bertahap, nyaman, dan sesuai dengan kemampuannya.",
@@ -221,7 +221,7 @@ export const userJourney = {
 export const coaching = {
   label: "Pendamping di Kolam",
   heading: "Coach yang Mendampingi, Bukan Sekadar Memberi Instruksi",
-  body: "Pendampingan yang baik membantu peserta memahami teknik sekaligus merasa lebih nyaman selama proses latihan. Gunakan bagian ini untuk memperkenalkan pendekatan dan kualitas tim coach Fella Swimming.",
+  body: "Pendampingan yang baik membantu peserta memahami teknik sekaligus merasa lebih nyaman selama proses latihan.",
   image: images.coaching,
   /**
    * NOTE: Replace this copy with verified coach information after client confirmation.
@@ -247,7 +247,7 @@ export const coaching = {
 };
 
 export const gallery = {
-  label: "Moments in Motion",
+  label: "Momen di Kolam",
   heading: "Setiap Sesi Memiliki Ceritanya Sendiri",
   items: [
     { src: images.gallery1, caption: "Pengenalan air untuk toddler", span: "tall" },
@@ -262,7 +262,7 @@ export const gallery = {
 export const progressStories = {
   label: "Perjalanan Peserta",
   heading: "Kemajuan Tidak Selalu Harus Besar untuk Berarti",
-  subLabel: "Contoh Perjalanan Belajar",
+  subLabel: "Tahapan belajar",
   /**
    * INTERNAL PLACEHOLDER:
    * "Replace with authentic participant stories after client approval."

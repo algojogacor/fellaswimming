@@ -33,14 +33,14 @@ export function Footer() {
               <Link
                 href={footer.social.instagram}
                 aria-label="Instagram Fella Swimming"
-                className="flex h-11 w-11 items-center justify-center rounded-full border border-ivory/15 transition-colors hover:border-coral hover:bg-coral"
+                className="flex h-11 w-11 items-center justify-center rounded-md border border-ivory/15 transition-colors hover:border-coral hover:bg-coral"
               >
                 <Instagram className="h-5 w-5" />
               </Link>
               <Link
                 href={footer.social.whatsapp}
                 aria-label="WhatsApp Fella Swimming"
-                className="flex h-11 w-11 items-center justify-center rounded-full border border-ivory/15 transition-colors hover:border-coral hover:bg-coral"
+                className="flex h-11 w-11 items-center justify-center rounded-md border border-ivory/15 transition-colors hover:border-coral hover:bg-coral"
               >
                 <MessageCircle className="h-5 w-5" />
               </Link>
@@ -59,7 +59,7 @@ export function Footer() {
                     href={link.href}
                     className="group inline-flex items-center gap-1.5 text-sm text-ivory/70 transition-colors hover:text-ivory"
                   >
-                    <span className="h-px w-0 bg-coral transition-all duration-300 group-hover:w-4" />
+                    <span className="h-px w-0 bg-coral transition-[width] duration-300 group-hover:w-4" />
                     {link.label}
                   </Link>
                 </li>
@@ -80,7 +80,7 @@ export function Footer() {
             </div>
             <Link
               href="#konsultasi"
-              className="mt-6 inline-flex items-center gap-2 rounded-full bg-coral px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-coral-soft"
+              className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-md bg-coral px-5 py-2.5 text-sm font-semibold text-white transition-[background-color,transform] hover:bg-coral-soft active:scale-[0.96]"
             >
               <MessageCircle className="h-4 w-4" />
               Konsultasi Sekarang
@@ -96,7 +96,7 @@ export function Footer() {
             className="inline-flex items-center gap-2 text-xs font-medium text-ivory/60 transition-colors hover:text-coral"
           >
             Kembali ke atas
-            <span className="flex h-7 w-7 items-center justify-center rounded-full border border-ivory/15 transition-colors hover:border-coral">
+            <span className="flex h-7 w-7 items-center justify-center rounded-md border border-ivory/15 transition-colors hover:border-coral">
               <ArrowUp className="h-3.5 w-3.5" />
             </span>
           </Link>

@@ -13,7 +13,7 @@ export function Programs() {
   return (
     <section
       id="program"
-      className="relative overflow-hidden bg-gradient-to-b from-ivory to-mint/20 py-20 md:py-28"
+      className="relative overflow-hidden bg-ice-blue py-20 md:py-28"
     >
       <div className="container-edge">
         {/* heading */}
@@ -43,7 +43,7 @@ export function Programs() {
               <RevealItem key={p.number}>
                 <article
                   className={cn(
-                    "group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-charcoal/10 bg-white shadow-[0_20px_50px_-30px_rgba(28,28,26,0.4)] transition-all duration-500 hover:shadow-[0_30px_60px_-25px_rgba(28,28,26,0.35)] md:flex-row",
+                    "group relative flex h-full flex-col overflow-hidden rounded-[0.85rem] border border-charcoal/10 bg-white shadow-[0_20px_50px_-30px_rgba(23,63,75,0.35)] transition-[border-color,box-shadow] duration-500 hover:border-coral/45 hover:shadow-[0_30px_60px_-25px_rgba(23,63,75,0.3)] md:flex-row",
                     flip && "md:flex-row-reverse"
                   )}
                 >
@@ -66,7 +66,7 @@ export function Programs() {
 
                   {/* content */}
                   <div className="flex flex-1 flex-col p-6 md:p-7">
-                    <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-mint/50 px-3 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-charcoal">
+                    <span className="inline-flex w-fit items-center gap-1.5 border-l-2 border-coral pl-3 text-[0.7rem] font-semibold uppercase tracking-wider text-charcoal">
                       {p.label}
                     </span>
                     <h3 className="mt-3 font-display text-2xl font-extrabold leading-tight text-charcoal md:text-2xl">

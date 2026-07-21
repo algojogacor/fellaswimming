@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Check, Star, HelpCircle } from "lucide-react";
+import { Check, HelpCircle } from "lucide-react";
 import { classFormats } from "@/data/content";
 import { SectionLabel } from "./section-label";
 import { Reveal, RevealGroup, RevealItem } from "./reveal";
@@ -30,19 +30,12 @@ export function ClassFormats() {
             <RevealItem key={item.name} className="h-full">
               <div
                 className={cn(
-                  "relative flex h-full flex-col rounded-[1.75rem] p-7 transition-all duration-500",
+                  "relative flex h-full flex-col border-t p-7 transition-[background-color,border-color,box-shadow,transform] duration-500",
                   item.recommended
-                    ? "bg-charcoal text-ivory shadow-[0_30px_60px_-25px_rgba(28,28,26,0.5)] md:-translate-y-3"
+                    ? "border-coral bg-charcoal text-ivory shadow-[0_30px_60px_-25px_rgba(23,63,75,0.5)]"
                     : "border border-charcoal/10 bg-white text-charcoal hover:border-coral/40"
                 )}
               >
-                {item.recommended && (
-                  <span className="absolute -top-3 left-1/2 inline-flex -translate-x-1/2 items-center gap-1 rounded-full bg-coral px-4 py-1.5 text-[0.7rem] font-bold uppercase tracking-wider text-white shadow-lg">
-                    <Star className="h-3 w-3 fill-white" />
-                    Populer
-                  </span>
-                )}
-
                 <h3
                   className={cn(
                     "font-display text-2xl font-extrabold leading-tight",
@@ -95,7 +88,7 @@ export function ClassFormats() {
                 <Link
                   href="#konsultasi"
                   className={cn(
-                    "mt-8 inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition-all",
+                    "mt-8 inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold transition-[background-color,border-color,color,transform] active:scale-[0.96]",
                     item.recommended
                       ? "bg-coral text-white hover:bg-coral-soft"
                       : "border border-charcoal/20 text-charcoal hover:border-coral hover:text-coral"
