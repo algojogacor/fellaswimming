@@ -30,10 +30,6 @@ export const metadata: Metadata = {
     "kelas renang dewasa",
   ],
   authors: [{ name: "Fella Swimming" }],
-  icons: {
-    icon: [{ url: "/logo.svg", type: "image/svg+xml" }],
-    shortcut: ["/logo.svg"],
-  },
   openGraph: {
     title: "Fella Swimming — Belajar Renang dengan Percaya Diri",
     description:

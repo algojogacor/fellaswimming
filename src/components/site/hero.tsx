@@ -74,12 +74,12 @@ export function Hero() {
         </div>
 
         {/* Description + CTAs */}
-        <div className="mt-12 grid grid-cols-12 gap-y-10 lg:mt-16 lg:gap-x-8">
+        <div className="mt-10 grid grid-cols-12 gap-y-10 lg:mt-12 lg:gap-x-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.4 }}
-            className="col-span-12 lg:col-span-6 lg:col-start-1"
+            className="col-span-12 lg:col-span-6 lg:col-start-1 lg:-mt-48"
           >
             <p className="max-w-xl text-base leading-relaxed text-charcoal/70 md:text-lg">
               {hero.description}

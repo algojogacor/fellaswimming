@@ -4,7 +4,6 @@ import { BrandIntro } from "@/components/site/brand-intro";
 import { Programs } from "@/components/site/programs";
 import { LearningPrinciples } from "@/components/site/learning-principles";
 import { ClassFormats } from "@/components/site/class-formats";
-import { WhyChoose } from "@/components/site/why-choose";
 import { UserJourney } from "@/components/site/user-journey";
 import { Coaching } from "@/components/site/coaching";
 import { Gallery } from "@/components/site/gallery";
@@ -23,11 +22,10 @@ export default function Home() {
         <Programs />
         <LearningPrinciples />
         <ClassFormats />
-        <WhyChoose />
-        <UserJourney />
         <Coaching />
         <Gallery />
         <ProgressStories />
+        <UserJourney />
         <Faq />
         <FinalCta />
       </main>

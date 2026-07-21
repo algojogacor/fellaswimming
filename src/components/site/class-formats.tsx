@@ -24,15 +24,15 @@ export function ClassFormats() {
         </div>
 
         {/* format comparison */}
-        <RevealGroup className="mt-12 grid grid-cols-1 gap-x-8 md:grid-cols-3 lg:mt-16">
+        <RevealGroup className="mt-12 grid grid-cols-1 gap-4 md:grid-cols-3 lg:mt-16 lg:gap-6">
           {classFormats.items.map((item) => (
             <RevealItem key={item.name} className="h-full">
               <div
                 className={cn(
-                  "relative flex h-full flex-col border-t py-7 transition-[border-color] duration-500",
+                  "relative flex h-full flex-col rounded-[0.9rem] border bg-white/70 p-7 shadow-[0_18px_45px_-38px_rgba(23,63,75,0.5)] transition-[border-color,box-shadow,transform] duration-500 md:p-8",
                   item.recommended
-                    ? "border-coral text-charcoal"
-                    : "border-charcoal/15 text-charcoal hover:border-coral/60"
+                    ? "border-coral/55 bg-white text-charcoal shadow-[0_22px_52px_-36px_rgba(23,63,75,0.45)]"
+                    : "border-charcoal/12 text-charcoal hover:-translate-y-0.5 hover:border-coral/50 hover:shadow-[0_24px_54px_-38px_rgba(23,63,75,0.48)]"
                 )}
               >
                 <h3
